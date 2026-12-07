@@ -22,6 +22,19 @@ README = "README.md"
 START = "<!-- WORK:START -->"
 END = "<!-- WORK:END -->"
 REPOS = f"https://api.github.com/users/{USER}/repos"
+# Hand-written lines. A flagship repo not listed here shows its GitHub description.
+COPY = {
+    "diffprompt": "Shows what a prompt edit broke before you ship it. The default CI "
+                  "gate caught 23 of 30 seeded regressions. `pip install diffprompt`",
+    "brok": "Finds the bottleneck in your architecture from cited numbers, no LLM in "
+            "the core. Right on every benchmark case, where gpt-4o-mini got 67%.",
+    "cacheguard": "Stops semantic caches from serving wrong answers. At the usual 0.85 "
+                  "threshold about 1 in 10 reuses is wrong, and a judge on borderline "
+                  "matches cut wrong answers by 61%.",
+    "OptiQuant": "My first look at markets. LightGBM and CatBoost with SHAP, backtest "
+                 "only.",
+}
+ORDER = list(COPY)
 
 
 def gh_get(url):
@@ -49,13 +62,14 @@ def build_block():
         r for r in list_repos()
         if not r["fork"] and not r["archived"] and "flagship" in (r.get("topics") or [])
     ]
-    repos.sort(key=lambda r: r["pushed_at"], reverse=True)
+    repos.sort(key=lambda r: ORDER.index(r["name"]) if r["name"] in ORDER else len(ORDER))
 
     if not repos:
         return "*No projects tagged `flagship` yet.*"
 
     rows = "\n".join(
-        f"| **[{r['name']}]({r['html_url']})** | {(r['description'] or '').strip()} |"
+        f"| **[{r['name']}]({r['html_url']})** "
+        f"| {COPY.get(r['name'], (r['description'] or '').strip())} |"
         for r in repos
     )
     return "| Project | What it does |\n|---|---|\n" + rows

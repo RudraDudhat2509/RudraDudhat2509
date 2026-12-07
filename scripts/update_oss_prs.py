@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
 """Refresh the live OSS proof block of the profile README.
 
-Renders, inside the OSS markers:
-  - stat badges (merged-upstream PR count, distinct repo count)
-  - an "in review" line (open PRs into external repos)
-  - a table of every merged PR into a repo USER does NOT own
+Renders, inside the OSS markers, a folded table of every merged PR into a repo
+USER does NOT own, then redraws the artwork with the same counts.
 
 Only counts upstream work. Anything in a repo USER owns is dropped.
 Runs in CI on a schedule.
@@ -15,6 +13,8 @@ import re
 import time
 import urllib.error
 import urllib.request
+
+from render import draw
 
 USER = "RudraDudhat2509"
 EMAIL = "contact.rdudhat@gmail.com"
@@ -38,6 +38,13 @@ MANUAL = [
         "folded_into": 2495,
     },
 ]
+# Merged, but not engineering work, so not counted.
+SKIP = {
+    "firstcontributions/first-contributions",
+    "ed-donner/llm_engineering",
+    "vatsalyd/NLP-Assignment",
+    "AaravWayneBanner/3GPP_Channel_Model",
+}
 README = "README.md"
 START = "<!-- OSS:START -->"
 END = "<!-- OSS:END -->"
@@ -54,8 +61,7 @@ def gh_get(url, tries=4):
             with urllib.request.urlopen(req) as resp:
                 return json.load(resp)
         except urllib.error.HTTPError as err:
-            # GitHub answers 403 or 429 when we call it too fast. This script
-            # runs twice per CI job (table, then banner), so wait and retry.
+            # GitHub answers 403 or 429 when we call it too fast.
             if err.code not in (403, 429) or attempt == tries - 1:
                 raise
             wait = int(err.headers.get("Retry-After") or 0)
@@ -83,7 +89,8 @@ def repo_of(item):
 
 
 def is_external(item):
-    return repo_of(item).split("/", 1)[0].lower() != USER.lower()
+    repo = repo_of(item)
+    return repo.split("/", 1)[0].lower() != USER.lower() and repo not in SKIP
 
 
 def externally_merged_commit(item):
@@ -188,28 +195,8 @@ def merged_upstream():
     return merged
 
 
-def build_counts():
-    """(merged PRs, distinct repos) for the banner to stamp.
-
-    Shared with render_dossier so the number on the artwork and the number in
-    the table can never disagree.
-    """
-    merged = merged_upstream()
-    return len(merged), len({repo_of(i) for i in merged})
-
-
-def build_block():
-    merged = merged_upstream()
-    open_prs = [i for i in search("is:open") if is_external(i)]
-
-    repos = sorted({repo_of(i) for i in merged})
-    review_repos = sorted({repo_of(i) for i in open_prs})
-
-    review = ""
-    if review_repos:
-        chips = " · ".join(f"[{r.split('/')[1]}](https://github.com/{r})" for r in review_repos)
-        review = f"**In review:** {chips}"
-
+def build_block(merged, open_prs):
+    """The full merged list, folded away so it does not swamp the page."""
     rows = sorted(merged, key=lambda i: i.get("closed_at") or "", reverse=True)
     table_rows = "\n".join(
         f"| [{repo_of(i)}](https://github.com/{repo_of(i)}) "
@@ -219,9 +206,12 @@ def build_block():
         for i in rows
     )
     table = "| Repo | Contribution | Merged |\n|---|---|---|\n" + table_rows
-
-    header = f'<div align="center">\n\n{review}\n\n</div>\n\n' if review else ""
-    return f"{header}{table}" if rows else header.rstrip()
+    review = " · ".join(
+        f"[{r.split('/')[1]}](https://github.com/{r})"
+        for r in sorted({repo_of(i) for i in open_prs})
+    )
+    return (f"<details>\n<summary>All {len(rows)} merged PRs, and where the open ones "
+            f"are</summary>\n\nIn review: {review}\n\n{table}\n\n</details>")
 
 
 def inject(block):
@@ -232,10 +222,18 @@ def inject(block):
     if new == content:
         print("no change")
         return
-    with open(README, "w", encoding="utf-8") as f:
+    with open(README, "w", encoding="utf-8", newline="\n") as f:
         f.write(new)
     print("updated")
 
 
+def main():
+    # Crawl once and share the result with the artwork.
+    merged = merged_upstream()
+    open_prs = [i for i in search("is:open") if is_external(i)]
+    inject(build_block(merged, open_prs))
+    draw(len(merged), len({repo_of(i) for i in merged}), len(open_prs))
+
+
 if __name__ == "__main__":
-    inject(build_block())
+    main()

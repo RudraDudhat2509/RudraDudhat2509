@@ -1,43 +1,84 @@
-<div align="center">
-
 <!-- BANNER:START -->
 
-<a href="https://rudradudhat2509.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/dossier-dark.svg?v=40-23">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/dossier-light.svg?v=40-23">
-    <img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/dossier-light.svg?v=40-23" alt="Case file on Rudra Dudhat, AI product engineer. 40 patches merged into 23 production repositories. Available winter 2026." width="100%">
-  </picture>
-</a>
+<a href="https://rudradudhat2509.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/hero-dark.svg?v=5164bce8"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/hero-light.svg?v=be4d156c" alt="I keep building. Rudra Dudhat, student at IIT Bhilai, writing an LLM from scratch." width="100%"></picture></a>
 
 <!-- BANNER:END -->
 
+<div align="center">
+
 <!-- LINKS:START -->
 
-<a href="https://rudradudhat2509.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-portfolio-dark.svg?v=40-23"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-portfolio-light.svg?v=40-23" alt="PORTFOLIO" height="34"></picture></a>
-<a href="https://rudradudhat2509.github.io/notes.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-notes-dark.svg?v=40-23"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-notes-light.svg?v=40-23" alt="FIELD NOTES" height="34"></picture></a>
-<a href="https://www.linkedin.com/in/rdudhat-iitbhilai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-linkedin-dark.svg?v=40-23"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-linkedin-light.svg?v=40-23" alt="LINKEDIN" height="34"></picture></a>
-<a href="https://twitter.com/rudrabuilds"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-x-dark.svg?v=40-23"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-x-light.svg?v=40-23" alt="X / @RUDRABUILDS" height="34"></picture></a>
-<a href="mailto:contact.rdudhat@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-email-dark.svg?v=40-23"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-email-light.svg?v=40-23" alt="EMAIL" height="34"></picture></a>
-<a href="https://pypi.org/project/diffprompt/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-pypi-dark.svg?v=40-23"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-pypi-light.svg?v=40-23" alt="DIFFPROMPT ON PyPI" height="34"></picture></a>
+<a href="https://rudradudhat2509.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-portfolio-dark.svg?v=559bd878"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-portfolio-light.svg?v=559bd878" alt="PORTFOLIO" height="34"></picture></a>
+<a href="https://rudradudhat2509.github.io/notes.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-notes-dark.svg?v=814bd16d"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-notes-light.svg?v=1e33f551" alt="FIELD NOTES" height="34"></picture></a>
+<a href="https://www.linkedin.com/in/rdudhat-iitbhilai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-linkedin-dark.svg?v=e6e17a7e"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-linkedin-light.svg?v=e27c4e15" alt="LINKEDIN" height="34"></picture></a>
+<a href="https://twitter.com/rudrabuilds"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-x-dark.svg?v=d2bf98f0"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-x-light.svg?v=80182313" alt="@RUDRABUILDS" height="34"></picture></a>
+<a href="mailto:contact.rdudhat@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-email-dark.svg?v=6694b932"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/link-email-light.svg?v=19b89571" alt="EMAIL" height="34"></picture></a>
 
 <!-- LINKS:END -->
 
 </div>
 
----
+<!-- TAPE:START -->
 
-## Evidence
+<a href="https://github.com/search?type=pullrequests&q=author%3ARudraDudhat2509+is%3Amerged+-user%3ARudraDudhat2509"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/tape-dark.svg?v=4b1047c7"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/tape-light.svg?v=35c44435" alt="36 PRs merged upstream" width="100%"></picture></a>
 
-Merged into other people's production codebases: observability, AI gateways, eval tooling, security scanners. This block rebuilds itself daily, because hardcoding your own PRs is embarrassing.
+<!-- TAPE:END -->
+
+I'm learning to code again, from scratch. I like proving people wrong, and I like being the youngest in the room.
+
+I'm looking for internships. If your team is hiring, [write to me](mailto:contact.rdudhat@gmail.com).
+
+<br>
+
+<!-- H-LLM:START -->
+
+<a href="https://github.com/RudraDudhat2509/build-your-own-llm"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/h-llm-dark.svg?v=e862138c"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/h-llm-light.svg?v=981f5d93" alt="Build My Own Llm" width="100%"></picture></a>
+
+<!-- H-LLM:END -->
+
+I'm writing a language model piece by piece, by hand, to prove to myself I can.
+
+<!-- LADDER:START -->
+
+<a href="https://github.com/RudraDudhat2509/build-your-own-llm"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/ladder-dark.svg?v=3c026ecb"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/ladder-light.svg?v=41041fdd" alt="Tokenizer, autograd, attention and char MLP done. Transformer block in progress." width="100%"></picture></a>
+
+<!-- LADDER:END -->
+
+My autograd engine matches PyTorch gradients to within 7e-15 on 200 random graphs. The tokenizer gets 2.92 bytes per token on held-out Shakespeare, where GPT-2 gets 3.09 (that comparison only holds on Shakespeare). [Read the code](https://github.com/RudraDudhat2509/build-your-own-llm).
+
+<br>
+
+<!-- H-OSS:START -->
+
+<a href="https://github.com/search?type=pullrequests&q=author%3ARudraDudhat2509+is%3Amerged+-user%3ARudraDudhat2509"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/h-oss-dark.svg?v=eb3afd00"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/h-oss-light.svg?v=c950f0a8" alt="Other People’S Code" width="100%"></picture></a>
+
+<!-- H-OSS:END -->
+
+<!-- STATS:START -->
+
+<a href="https://github.com/search?type=pullrequests&q=author%3ARudraDudhat2509+is%3Amerged+-user%3ARudraDudhat2509"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/stats-dark.svg?v=17ae2f60"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/stats-light.svg?v=ecce36ff" alt="36 PRs merged into 19 repos, 24 still in review" width="100%"></picture></a>
+
+<!-- STATS:END -->
+
+Some of the bugs:
+
+| Project | What was broken |
+|---|---|
+| **OpenTelemetry** | [One NaN measurement poisoned the aggregated metric](https://github.com/open-telemetry/opentelemetry-python/pull/5336) |
+| **MLflow** | [Agent span data was stored under the wrong keys](https://github.com/mlflow/mlflow/pull/24290) |
+| **LiteLLM** | [The last deleted model never got evicted across instances](https://github.com/BerriAI/litellm/pull/28608) |
+| **Arize Phoenix** | [Generator inputs vanished when creating a dataset](https://github.com/Arize-ai/phoenix/pull/13791) |
+| **gRPC** | [Deleting the last metadata value left a ghost key behind](https://github.com/grpc/grpc/pull/42974) |
+| **Jaeger** | [A nil predicate panicked instead of returning an error](https://github.com/jaegertracing/jaeger/pull/9709) |
+| **OpenVINO** | [A regex typo silently dropped input shapes](https://github.com/openvinotoolkit/openvino/pull/37889) |
+| **SageMaker SDK** | [The stream reader hung forever without a trailing newline](https://github.com/aws/sagemaker-python-sdk/pull/6279) |
 
 <!-- OSS:START -->
 
-<div align="center">
+<details>
+<summary>All 36 merged PRs, and where the open ones are</summary>
 
-**In review:** [litellm](https://github.com/BerriAI/litellm) · [garak](https://github.com/NVIDIA/garak) · [sagemaker-python-sdk](https://github.com/aws/sagemaker-python-sdk) · [darnit](https://github.com/darnitdevorg/darnit) · [deepchem](https://github.com/deepchem/deepchem) · [gprMax](https://github.com/gprMax/gprMax) · [jaeger](https://github.com/jaegertracing/jaeger) · [karmada](https://github.com/karmada-io/karmada) · [krkn](https://github.com/krkn-chaos/krkn) · [sdk](https://github.com/kubeflow/sdk) · [kyverno](https://github.com/kyverno/kyverno) · [langfuse-python](https://github.com/langfuse/langfuse-python) · [neural-lam](https://github.com/mllam/neural-lam) · [movement](https://github.com/neuroinformatics-unit/movement) · [opentelemetry-python](https://github.com/open-telemetry/opentelemetry-python) · [kruise](https://github.com/openkruise/kruise) · [openvino](https://github.com/openvinotoolkit/openvino) · [oss-crs](https://github.com/ossf/oss-crs) · [sktime](https://github.com/sktime/sktime)
-
-</div>
+In review: [litellm](https://github.com/BerriAI/litellm) · [garak](https://github.com/NVIDIA/garak) · [sagemaker-python-sdk](https://github.com/aws/sagemaker-python-sdk) · [darnit](https://github.com/darnitdevorg/darnit) · [deepchem](https://github.com/deepchem/deepchem) · [gprMax](https://github.com/gprMax/gprMax) · [jaeger](https://github.com/jaegertracing/jaeger) · [karmada](https://github.com/karmada-io/karmada) · [krkn](https://github.com/krkn-chaos/krkn) · [sdk](https://github.com/kubeflow/sdk) · [kyverno](https://github.com/kyverno/kyverno) · [langfuse-python](https://github.com/langfuse/langfuse-python) · [neural-lam](https://github.com/mllam/neural-lam) · [movement](https://github.com/neuroinformatics-unit/movement) · [opentelemetry-python](https://github.com/open-telemetry/opentelemetry-python) · [kruise](https://github.com/openkruise/kruise) · [openvino](https://github.com/openvinotoolkit/openvino) · [oss-crs](https://github.com/ossf/oss-crs) · [sktime](https://github.com/sktime/sktime)
 
 | Repo | Contribution | Merged |
 |---|---|---|
@@ -59,7 +100,6 @@ Merged into other people's production codebases: observability, AI gateways, eva
 | [aws/sagemaker-python-sdk](https://github.com/aws/sagemaker-python-sdk) | [Fix LineIterator hanging forever when the stream ends without a trailing newline](https://github.com/aws/sagemaker-python-sdk/pull/6279) | 2026-09-30 |
 | [mllam/neural-lam](https://github.com/mllam/neural-lam) | [Reject step < 1 in --*_steps_to_log and --var_leads_metrics_watch](https://github.com/mllam/neural-lam/pull/746) | 2026-09-21 |
 | [mesa/mesa](https://github.com/mesa/mesa) | [Make select() raise on invalid float at_most instead of silently ignoring it](https://github.com/mesa/mesa/pull/3853) | 2026-09-15 |
-| [vatsalyd/NLP-Assignment](https://github.com/vatsalyd/NLP-Assignment) | [Fix Q4 grammar-check latency (dedupe binarization, cache CKY index, skip unused leftcorner calc)](https://github.com/vatsalyd/NLP-Assignment/pull/5) | 2026-09-08 |
 | [OpenLake/Student_Database_COSA](https://github.com/OpenLake/Student_Database_COSA) | [fix: add rate limiting to /auth/login and /auth/register](https://github.com/OpenLake/Student_Database_COSA/pull/268) | 2026-08-22 |
 | [OpenLake/Student_Database_COSA](https://github.com/OpenLake/Student_Database_COSA) | [fix: profile update no longer trusts a client-supplied userId (IDOR)](https://github.com/OpenLake/Student_Database_COSA/pull/269) | 2026-08-22 |
 | [OpenLake/Student_Database_COSA](https://github.com/OpenLake/Student_Database_COSA) | [fix: don't leak literal "undefined" into the header when user_id is missing](https://github.com/OpenLake/Student_Database_COSA/pull/267) | 2026-08-22 |
@@ -78,37 +118,36 @@ Merged into other people's production codebases: observability, AI gateways, eva
 | [usestrix/strix](https://github.com/usestrix/strix) | [fix: route ollama models through ollama_chat so tool calling works](https://github.com/usestrix/strix/pull/562) | 2026-06-16 |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | [fix: evict last deleted model in multi-instance deployments](https://github.com/BerriAI/litellm/pull/28608) | 2026-06-12 |
 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | [fix: extend `mlflow.sourceRun` metrics filter to cover post-hoc linked OTLP traces](https://github.com/mlflow/mlflow/pull/23591) | 2026-05-27 |
-| [AaravWayneBanner/3GPP_Channel_Model](https://github.com/AaravWayneBanner/3GPP_Channel_Model) | [docs: add comprehensive codebase documentation](https://github.com/AaravWayneBanner/3GPP_Channel_Model/pull/1) | 2026-05-23 |
-| [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | [Add Rudra Dudhat to Contributors list](https://github.com/firstcontributions/first-contributions/pull/112218) | 2026-02-20 |
-| [ed-donner/llm_engineering](https://github.com/ed-donner/llm_engineering) | [Add Market Research Agent notebook to community-contributions](https://github.com/ed-donner/llm_engineering/pull/617) | 2025-08-23 |
+
+</details>
 
 <!-- OSS:END -->
 
----
+<br>
 
-## Selected work
+<!-- H-WORK:START -->
 
-Tag a repo `flagship` on GitHub and it shows up here on the next daily run. No hand-editing this file.
+<a href="https://github.com/RudraDudhat2509?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/h-work-dark.svg?v=3180a0f5"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/h-work-light.svg?v=4d06c8a8" alt="Things That Work" width="100%"></picture></a>
+
+<!-- H-WORK:END -->
 
 <!-- WORK:START -->
 
 | Project | What it does |
 |---|---|
-| **[diffprompt](https://github.com/RudraDudhat2509/diffprompt)** | git diff for prompt engineers - catch behavioural prompt regressions before they ship. |
-| **[cacheguard](https://github.com/RudraDudhat2509/cacheguard)** | Drop-in safety layer that stops semantic caches from silently returning wrong answers — with the first independent open benchmark of semantic-cache false-hit rates. Free, local, LiteLLM + OpenTelemetry. |
-| **[brok](https://github.com/RudraDudhat2509/brok)** | An MCP that reviews your architecture, estimates real capacity from cited numbers, surfaces the trade-offs you are making, and roasts bad design in a dry voice. Deterministic engine, no model, runs free and local. |
-| **[OptiQuant](https://github.com/RudraDudhat2509/OptiQuant)** | AI-powered quantitative trading platform - ensemble ML (LightGBM + CatBoost + RF), backtesting engine, and live signal scoring. Previously deployed on AWS EC2, now on Streamlit Cloud. |
+| **[diffprompt](https://github.com/RudraDudhat2509/diffprompt)** | Shows what a prompt edit broke before you ship it. The default CI gate caught 23 of 30 seeded regressions. `pip install diffprompt` |
+| **[brok](https://github.com/RudraDudhat2509/brok)** | Finds the bottleneck in your architecture from cited numbers, no LLM in the core. Right on every benchmark case, where gpt-4o-mini got 67%. |
+| **[cacheguard](https://github.com/RudraDudhat2509/cacheguard)** | Stops semantic caches from serving wrong answers. At the usual 0.85 threshold about 1 in 10 reuses is wrong, and a judge on borderline matches cut wrong answers by 61%. |
+| **[OptiQuant](https://github.com/RudraDudhat2509/OptiQuant)** | My first look at markets. LightGBM and CatBoost with SHAP, backtest only. |
 
 <!-- WORK:END -->
 
----
+Side quests: [ragbait](https://github.com/RudraDudhat2509/ragbait), [iceman](https://github.com/RudraDudhat2509/iceman), [ctxbridge](https://github.com/RudraDudhat2509/ctxbridge).
 
-## The rest
+<br>
 
-Working notes that publish themselves straight from a repo: **[Field Notes](https://rudradudhat2509.github.io/notes.html)** (push a `.txt`, it shows up typeset). Built-for-the-plot side quests: **[ragbait](https://github.com/RudraDudhat2509/ragbait)**, **[iceman](https://github.com/RudraDudhat2509/iceman)**, **[ctxbridge](https://github.com/RudraDudhat2509/ctxbridge)**.
+<!-- FOOTER:START -->
 
-<div align="center">
+<a href="https://rudradudhat2509.github.io/"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/footer.svg?v=9816ebe7" alt="Off the clock: NRG, Uncharted, 2am Valorant" width="100%"></a>
 
-**Peer reviewed: funny · delusional · ambitious. Fueled by tea, not coffee.**
-
-</div>
+<!-- FOOTER:END -->
