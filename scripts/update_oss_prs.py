@@ -12,6 +12,8 @@ Runs in CI on a schedule.
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.request
 
 USER = "RudraDudhat2509"
@@ -41,14 +43,27 @@ START = "<!-- OSS:START -->"
 END = "<!-- OSS:END -->"
 SEARCH = "https://api.github.com/search/issues"
 
-def gh_get(url):
+def gh_get(url, tries=4):
     req = urllib.request.Request(url)
     req.add_header("Accept", "application/vnd.github+json")
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if token:
         req.add_header("Authorization", f"Bearer {token}")
-    with urllib.request.urlopen(req) as resp:
-        return json.load(resp)
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(req) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as err:
+            # GitHub answers 403 or 429 when we call it too fast. This script
+            # runs twice per CI job (table, then banner), so wait and retry.
+            if err.code not in (403, 429) or attempt == tries - 1:
+                raise
+            wait = int(err.headers.get("Retry-After") or 0)
+            if not wait and err.headers.get("X-RateLimit-Remaining") == "0":
+                wait = int(err.headers["X-RateLimit-Reset"]) - time.time() + 1
+            wait = wait if wait > 0 else 60 * 2 ** attempt
+            print(f"{err.code} from GitHub, retrying in {wait:.0f}s: {err.read()[:200]!r}")
+            time.sleep(wait)
 
 
 def search(qualifier):
