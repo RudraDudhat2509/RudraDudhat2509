@@ -56,7 +56,7 @@ My autograd engine matches PyTorch gradients to within 7e-15 on 200 random graph
 
 <!-- STATS:START -->
 
-<a href="https://github.com/search?type=pullrequests&q=author%3ARudraDudhat2509+is%3Amerged+-user%3ARudraDudhat2509"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/stats-dark.svg?v=17ae2f60"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/stats-light.svg?v=ecce36ff" alt="36 PRs merged into 19 repos, 24 still in review" width="100%"></picture></a>
+<a href="https://github.com/search?type=pullrequests&q=author%3ARudraDudhat2509+is%3Amerged+-user%3ARudraDudhat2509"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/stats-dark.svg?v=75da5228"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/stats-light.svg?v=b8715f1b" alt="36 PRs merged into 19 repos, 25 still in review" width="100%"></picture></a>
 
 <!-- STATS:END -->
 
