@@ -20,7 +20,7 @@
 
 <!-- TAPE:START -->
 
-<a href="https://github.com/search?type=pullrequests&q=author%3ARudraDudhat2509+is%3Amerged+-user%3ARudraDudhat2509"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/tape-dark.svg?v=4b1047c7"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/tape-light.svg?v=35c44435" alt="36 PRs merged upstream" width="100%"></picture></a>
+<a href="https://github.com/search?type=pullrequests&q=author%3ARudraDudhat2509+is%3Amerged+-user%3ARudraDudhat2509"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/tape-dark.svg?v=37407208"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/tape-light.svg?v=f998dbba" alt="39 PRs merged upstream" width="100%"></picture></a>
 
 <!-- TAPE:END -->
 
@@ -56,7 +56,7 @@ My autograd engine matches PyTorch gradients to within 7e-15 on 200 random graph
 
 <!-- STATS:START -->
 
-<a href="https://github.com/search?type=pullrequests&q=author%3ARudraDudhat2509+is%3Amerged+-user%3ARudraDudhat2509"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/stats-dark.svg?v=75da5228"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/stats-light.svg?v=b8715f1b" alt="36 PRs merged into 19 repos, 25 still in review" width="100%"></picture></a>
+<a href="https://github.com/search?type=pullrequests&q=author%3ARudraDudhat2509+is%3Amerged+-user%3ARudraDudhat2509"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/stats-dark.svg?v=91a200a7"><img src="https://raw.githubusercontent.com/RudraDudhat2509/RudraDudhat2509/main/assets/stats-light.svg?v=6f3b7bb2" alt="39 PRs merged into 20 repos, 23 still in review" width="100%"></picture></a>
 
 <!-- STATS:END -->
 
@@ -76,12 +76,15 @@ Some of the bugs:
 <!-- OSS:START -->
 
 <details>
-<summary>All 36 merged PRs, and where the open ones are</summary>
+<summary>All 39 merged PRs, and where the open ones are</summary>
 
-In review: [litellm](https://github.com/BerriAI/litellm) · [garak](https://github.com/NVIDIA/garak) · [sagemaker-python-sdk](https://github.com/aws/sagemaker-python-sdk) · [darnit](https://github.com/darnitdevorg/darnit) · [deepchem](https://github.com/deepchem/deepchem) · [gprMax](https://github.com/gprMax/gprMax) · [jaeger](https://github.com/jaegertracing/jaeger) · [karmada](https://github.com/karmada-io/karmada) · [krkn](https://github.com/krkn-chaos/krkn) · [sdk](https://github.com/kubeflow/sdk) · [kyverno](https://github.com/kyverno/kyverno) · [langfuse-python](https://github.com/langfuse/langfuse-python) · [neural-lam](https://github.com/mllam/neural-lam) · [movement](https://github.com/neuroinformatics-unit/movement) · [opentelemetry-python](https://github.com/open-telemetry/opentelemetry-python) · [kruise](https://github.com/openkruise/kruise) · [openvino](https://github.com/openvinotoolkit/openvino) · [oss-crs](https://github.com/ossf/oss-crs) · [sktime](https://github.com/sktime/sktime)
+In review: [litellm](https://github.com/BerriAI/litellm) · [garak](https://github.com/NVIDIA/garak) · [sagemaker-python-sdk](https://github.com/aws/sagemaker-python-sdk) · [darnit](https://github.com/darnitdevorg/darnit) · [deepchem](https://github.com/deepchem/deepchem) · [jaeger](https://github.com/jaegertracing/jaeger) · [karmada](https://github.com/karmada-io/karmada) · [krkn](https://github.com/krkn-chaos/krkn) · [sdk](https://github.com/kubeflow/sdk) · [kyverno](https://github.com/kyverno/kyverno) · [langfuse-python](https://github.com/langfuse/langfuse-python) · [neural-lam](https://github.com/mllam/neural-lam) · [movement](https://github.com/neuroinformatics-unit/movement) · [opentelemetry-python](https://github.com/open-telemetry/opentelemetry-python) · [kruise](https://github.com/openkruise/kruise) · [openvino](https://github.com/openvinotoolkit/openvino) · [oss-crs](https://github.com/ossf/oss-crs) · [sktime](https://github.com/sktime/sktime)
 
 | Repo | Contribution | Merged |
 |---|---|---|
+| [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | [fix(sampling): keep last-good strategies when reload gets a literal null](https://github.com/jaegertracing/jaeger/pull/10346) | 2026-12-09 |
+| [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) | [fix(cli): report composition errors from darnit run without a stack trace](https://github.com/darnitdevorg/darnit/pull/956) | 2026-12-09 |
+| [gprMax/gprMax](https://github.com/gprMax/gprMax) | [fix(grid): regenerate auto-named source/receiver IDs after src_steps/rx_steps](https://github.com/gprMax/gprMax/pull/974) | 2026-12-09 |
 | [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) | [fix(cli): stop git from hanging under darnit serve on Windows](https://github.com/darnitdevorg/darnit/pull/890) | 2026-12-07 |
 | [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) | [fix(cli): exit 1 when audit or plan filters leave no controls](https://github.com/darnitdevorg/darnit/pull/857) | 2026-12-07 |
 | [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) | [fix(cli): make validate load controls so bad steps are reported](https://github.com/darnitdevorg/darnit/pull/887) | 2026-12-07 |
